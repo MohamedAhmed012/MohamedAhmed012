@@ -8,7 +8,7 @@
 
 - 🌱 **Currently learning:** ** Big Data with Spark & Hadoop, Linux **
 - 👯 **Looking to collaborate on:** ** Data Engineering projects**
-- 💬 **Ask me about:** **Python, SQL, ETL, DWH, and Power BI**
+- 💬 **Ask me about:** **Python, SQL, ETL,and DWH **
 - 📫 **How to reach me:** [omohamedoahmed@gmail.com](mailto:omohamedoahmed@gmail.com)
 
 ---
