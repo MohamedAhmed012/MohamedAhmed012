@@ -52,21 +52,12 @@
   <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="40" height="40"/>
   </a>
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/>
-  </a>
-  <a href="https://spark.apache.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apachespark/apachespark-original.svg" alt="Apache Spark" width="40" height="40"/>
-  </a>
-  <a href="https://hadoop.apache.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/hadoop/hadoop-original.svg" alt="Hadoop" width="40" height="40"/>
-  </a>
-</p>
+
 
 ### 📚 Core Concepts
 
 <p align="left">
-  <img src="https://img.shields.io/badge/SQL_&_T--SQL-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" alt="SQL and T-SQL"/>
+  <img src="https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" alt="SQL"/>
   <img src="https://img.shields.io/badge/ETL-0052CC?style=for-the-badge" alt="ETL"/>
   <img src="https://img.shields.io/badge/Data_Warehousing-4479A1?style=for-the-badge" alt="Data Warehousing"/>
   <img src="https://img.shields.io/badge/Star_Schema-6A5ACD?style=for-the-badge" alt="Star Schema"/>
