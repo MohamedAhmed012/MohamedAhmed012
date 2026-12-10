@@ -1,12 +1,6 @@
 
 <h1 align="center">Hi 👋, I'm Mohamed Ahmed</h1>
-<h3 align="center">Data Engineer </h3>
-
-<p align="center">
-  <a href="https://github.com/MohamedAhmed012">
-    <img src="https://komarev.com/ghpvc/?username=MohamedAhmed012&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-  </a>
-</p>
+<h3 align="center">Data Engineer</h3>
 
 ---
 
@@ -52,7 +46,7 @@
   <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="40" height="40"/>
   </a>
-
+</p>
 
 ### 📚 Core Concepts
 
